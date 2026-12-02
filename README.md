@@ -15,6 +15,18 @@ Developed as part of the Erasmus+ **AI for VET** project (*AI for Vocational Edu
 
 ---
 
+## 📸 Screenshots
+
+| Gradient Descent Optimization | Confusion Matrix & Live ROC Curve |
+|---|---|
+| ![Gradient Descent](docs/screenshots/01-gradient-descent.png) | ![Confusion Matrix & ROC](docs/screenshots/02-confusion-matrix-roc.png) |
+
+| Neural Network (XOR Boundary) | Q-Learning Grid Agent |
+|---|---|
+| ![Neural Network XOR](docs/screenshots/05-neural-network-xor.png) | ![Q-Learning Maze](docs/screenshots/06-qlearning-maze.png) |
+
+---
+
 ## ✨ Features
 
 | Feature | Description |
