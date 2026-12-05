@@ -2,6 +2,9 @@
 
 All notable changes to the `tiny_aisim` plugin will be documented in this file.
 
+## 1.0.1 - 2026-12-05 (stable)
+- The toolbar icon is the network, the same as the plugin icon.
+
 ## [1.0.0] - 2026-11-14
 
 ### Changed

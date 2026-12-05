@@ -31,12 +31,10 @@ export const cardClass = 'aisim-simulation-card';
 export const placeholderClass = 'aisim-editor-placeholder';
 
 export const iconSvg =
-    '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">' +
-    '<path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" ' +
-    'stroke-linecap="round" stroke-linejoin="round"/>' +
-    '<path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" ' +
-    'stroke-linecap="round" stroke-linejoin="round"/>' +
-    '<path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" ' +
-    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" ' +
+    'stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' +
+    '<circle cx="5" cy="6" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="12" cy="12" r="2.5"/>' +
+    '<circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/>' +
+    '<path d="M7.5 6l2 6M7.5 18l2-6M14.5 12l2-6M14.5 12l2 6"/>' +
     '</svg>';
 
