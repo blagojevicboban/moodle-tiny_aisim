@@ -32,9 +32,9 @@ export const placeholderClass = 'aisim-editor-placeholder';
 
 export const iconSvg =
     '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" ' +
-    'stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' +
+    'stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none">' +
     '<circle cx="5" cy="6" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="12" cy="12" r="2.5"/>' +
     '<circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/>' +
     '<path d="M7.5 6l2 6M7.5 18l2-6M14.5 12l2-6M14.5 12l2 6"/>' +
-    '</svg>';
+    '</g></svg>';
 
