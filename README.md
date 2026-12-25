@@ -1,5 +1,7 @@
 # Tiny AI Simulation (`tiny_aisim`)
 
+**Website:** [AISim on CodeLab Edu](https://codelabedu.com/machine-learning-simulations-moodle) · [playground](https://codelabedu.com/play-aisim) · [free question packs](https://codelabedu.com/packs)
+
 [![Moodle Plugin CI](https://github.com/blagojevicboban/moodle-tiny_aisim/actions/workflows/ci.yml/badge.svg)](https://github.com/blagojevicboban/moodle-tiny_aisim/actions/workflows/ci.yml)
 [![Moodle](https://img.shields.io/badge/Moodle-4.5%20to%205.3-orange.svg)](https://moodle.org)
 [![PHP](https://img.shields.io/badge/PHP-8.2%2B-purple.svg)](https://php.net)
