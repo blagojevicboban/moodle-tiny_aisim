@@ -58,6 +58,9 @@ jobs:
           sudo locale-gen en_AU.UTF-8
           echo "NVM_DIR=$HOME/.nvm" >> $GITHUB_ENV
 
+      - name: Add the required plugin filter_aisim
+        run: moodle-plugin-ci add-plugin blagojevicboban/moodle-filter_aisim
+
       # moodle-plugin-ci 4.5.12 copies files with their permissions (symfony/filesystem 5.4.56), so git's read-only
       # object files make its grunt step fail restoring the plugin (moodlehq/moodle-plugin-ci#409).
       - name: Make the checkout's git objects writable
@@ -92,4 +95,8 @@ jobs:
       - name: Grunt
         if: ${{ !cancelled() }}
         run: moodle-plugin-ci grunt --max-lint-warnings 0
+
+      - name: PHPUnit tests
+        if: ${{ !cancelled() }}
+        run: moodle-plugin-ci phpunit --fail-on-warning
 

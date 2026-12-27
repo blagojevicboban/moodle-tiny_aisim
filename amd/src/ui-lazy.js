@@ -19,7 +19,7 @@
  * The fields of every simulation are described in SIMS; the dialog is the tiny_aisim/dialog template, and the option
  * labels are the language strings the simulations themselves use (filter_aisim), so they are translated once.
  *
- * @module tiny_aisim/ui
+ * @module tiny_aisim/ui-lazy
  * @copyright 2026 Boban Blagojević
  * @license http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */

@@ -2,6 +2,11 @@
 
 All notable changes to the `tiny_aisim` plugin will be documented in this file.
 
+## 1.0.3 - 2026-12-27 (stable)
+- Moved dialog UI to `ui-lazy.js` (loaded on demand when opening the dialog, removing 10.6 KB from Moodle `first.js`).
+- Added PHPUnit tests (`tests/plugininfo_test.php`) and enabled `phpunit` in CI.
+- Aligned dependency on `filter_aisim` `1.0.3` (`2026122700`) and updated Marketplace `description.html` with all four AI simulation plugins and recent changes.
+
 ## 1.0.2 - 2026-12-05 (stable)
 - Toolbar icon is drawn as an outline: Moodle CSS filled the shapes.
 

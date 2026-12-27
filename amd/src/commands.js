@@ -23,7 +23,6 @@
 
 import {getString} from 'core/str';
 import {component, buttonName, menuItemName, icon, iconSvg, dataAttribute, cardClass} from './common';
-import {openDialog} from './ui';
 
 /**
  * Check if the element is an AI simulation container or placeholder.
@@ -56,7 +55,7 @@ export const getSetup = async() => {
     return (editor) => {
         editor.ui.registry.addIcon(icon, iconSvg);
 
-        const open = (existingNode = null) => openDialog(editor, existingNode);
+        const open = (existingNode = null) => import('./ui-lazy').then((m) => m.openDialog(editor, existingNode));
 
         editor.ui.registry.addButton(buttonName, {
             icon,
