@@ -65,7 +65,7 @@ final class plugininfo_test extends \advanced_testcase {
         $files = glob(__DIR__ . '/../amd/src/*.js');
         $this->assertNotEmpty($files);
         foreach ($files as $file) {
-            $this->assertDoesNotMatchRegularExpression('/\bimport\(\s*[\'"`]\./', file_get_contents($file), basename($file));
+            $this->assertDoesNotMatchRegularExpression('/\bimport\(\s*[\'"\x60]\./', file_get_contents($file), basename($file));
         }
     }
 }
