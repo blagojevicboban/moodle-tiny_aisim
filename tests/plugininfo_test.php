@@ -57,4 +57,15 @@ final class plugininfo_test extends \advanced_testcase {
         $this->assertSame('privacy:metadata', $reason);
         $this->assertNotEmpty(get_string($reason, 'tiny_aisim'));
     }
+
+    /**
+     * Dynamic imports use the full module name: RequireJS cannot load a relative one (the dialog did not open in 1.0.3).
+     */
+    public function test_no_relative_dynamic_imports(): void {
+        $files = glob(__DIR__ . '/../amd/src/*.js');
+        $this->assertNotEmpty($files);
+        foreach ($files as $file) {
+            $this->assertDoesNotMatchRegularExpression('/\bimport\(\s*[\'"`]\./', file_get_contents($file), basename($file));
+        }
+    }
 }

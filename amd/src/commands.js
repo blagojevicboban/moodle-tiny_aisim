@@ -55,7 +55,7 @@ export const getSetup = async() => {
     return (editor) => {
         editor.ui.registry.addIcon(icon, iconSvg);
 
-        const open = (existingNode = null) => import('./ui-lazy').then((m) => m.openDialog(editor, existingNode));
+        const open = (existingNode = null) => import('tiny_aisim/ui-lazy').then((m) => m.openDialog(editor, existingNode));
 
         editor.ui.registry.addButton(buttonName, {
             icon,

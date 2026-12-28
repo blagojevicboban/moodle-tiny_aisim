@@ -2,6 +2,9 @@
 
 All notable changes to the `tiny_aisim` plugin will be documented in this file.
 
+## 1.0.4 - 2026-12-28 (stable)
+- Fixed: the toolbar button, the menu item and the double click on a simulation did not open the dialog in 1.0.3.
+
 ## 1.0.3 - 2026-12-27 (stable)
 - Moved dialog UI to `ui-lazy.js` (loaded on demand when opening the dialog, removing 10.6 KB from Moodle `first.js`).
 - Added PHPUnit tests (`tests/plugininfo_test.php`) and enabled `phpunit` in CI.
