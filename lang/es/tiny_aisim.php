@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['activationfn'] = 'Función de activación';
-$string['aisim:viewplugin'] = 'Usar el plugin de Simulación de IA en el editor TinyMCE';
+$string['aisim:viewplugin'] = 'Usar la extensión de Simulación de IA en el editor TinyMCE';
 $string['bias'] = 'Sesgo b';
 $string['button'] = 'Insertar Simulación de IA';
 $string['cancel'] = 'Cancelar';
@@ -60,7 +60,7 @@ $string['pluginname'] = 'Simulación de IA';
 $string['polydegree'] = 'Grado del polinomio (d)';
 $string['population'] = 'Población';
 $string['preview'] = 'Vista previa de la simulación';
-$string['privacy:metadata'] = 'El plugin Tiny Simulación de IA no almacena ningún dato personal.';
+$string['privacy:metadata'] = 'La extensión Tiny Simulación de IA no almacena ningún dato personal.';
 $string['readonly'] = 'Modo de solo lectura (impedir que los estudiantes cambien parámetros)';
 $string['regularization'] = 'Regularización (λ)';
 $string['samplesize'] = 'Tamaño de la muestra';
